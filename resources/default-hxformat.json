@@ -144,6 +144,7 @@
 	},
 	"sameLine": {
 		"anonFunctionBody": "same",
+		"assignment": "same",
 		"caseBody": "next",
 		"catchBody": "next",
 		"comprehensionFor": "same",
@@ -995,6 +996,10 @@
 					"type": "fillLine"
 				}
 			]
+		},
+		"ternary": {
+			"defaultWrap": "noWrap",
+			"rules": []
 		},
 		"typeParameter": {
 			"defaultWrap": "noWrap",
